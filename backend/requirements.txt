@@ -1,0 +1,5 @@
+﻿fastapi
+uvicorn[standard]
+pwdlib[argon2]
+cryptography==50.0.2
+python-dotenv>=1.0,<2
