@@ -1,4 +1,4 @@
-import base64
+﻿import base64
 import hashlib
 import json
 import os
@@ -88,8 +88,14 @@ app = FastAPI(
     version="1.0.0",
 )
 
+configured_frontend_origin = (
+    os.getenv("PASSGUARD_FRONTEND_URL")
+    or os.getenv("FRONTEND_ORIGIN")
+    or "http://localhost:5173"
+).rstrip("/")
+
 origins = [
-    os.getenv("FRONTEND_ORIGIN", "http://localhost:5173").rstrip("/"),
+    configured_frontend_origin,
     "http://localhost:5173",
     "http://127.0.0.1:5173",
 ]
