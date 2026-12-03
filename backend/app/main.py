@@ -803,7 +803,7 @@ def validate_username(username):
     if not re.fullmatch(r"[A-Za-z0-9_.-]{3,32}", username):
         raise HTTPException(
             status_code=400,
-            detail="Username must contain 3â€“32 letters, numbers, dots, underscores or hyphens.",
+            detail="Username must contain 3-32 letters, numbers, dots, underscores or hyphens.",
         )
 
 
@@ -1855,7 +1855,7 @@ def crunch_create_job(payload: CrunchJobRequest, user=Depends(get_current_user))
         if not any(token in payload.template for token in "@,%^"):
             raise HTTPException(status_code=422, detail="Template must contain at least one Crunch placeholder: @ , % or ^.")
     if payload.pattern_type == "word_permutation" and (not payload.word_tokens or any(not re.fullmatch(r"[A-Za-z0-9._-]{1,32}", word) for word in payload.word_tokens)):
-        raise HTTPException(status_code=422, detail="Provide 1â€“16 simple words using letters, digits, dot, underscore or hyphen.")
+        raise HTTPException(status_code=422, detail="Provide 1-16 simple words using letters, digits, dot, underscore or hyphen.")
     if not re.fullmatch(r"[A-Za-z0-9_-]{1,48}", payload.output_name):
         raise HTTPException(status_code=422, detail="Output name may contain only letters, digits, underscores and hyphens.")
     if payload.duplicate_limit not in {"unlimited", "2", "3"}:
@@ -1978,5 +1978,5 @@ def crunch_clear_history(user=Depends(get_current_user)):
 def crunch_download(job_id: str, user=Depends(get_current_user)):
     row = crunch_job_for_user(job_id, user)
     data = crunch_agent_request(f"/jobs/{row['agent_job_id']}/download")
-    return Response(content=base64.b64decode(data["content_base64"]), media_type="text/plain", headers={"Content-Disposition": f"attachment; filename=\"{row['output_name']}.txt\""})
+    return Response(content=base64.b64decode(data["content_base64"]), media_type="application/zip", headers={"Content-Disposition": f"attachment; filename=\"{data['file_name']}\""})
 
