@@ -6,6 +6,28 @@ The project combines browser-side password-security features with a backend API 
 
 > **Project status:** Development project for local use and authorized security testing. It has not been presented as an independently audited or production-certified security product.
 
+## Application screenshots
+
+The following screenshots show the main PassGuard application interfaces.
+
+<table>
+<tr>
+<td width="50%"><strong>01. Login</strong><br><img src="docs/screenshots/gallery/01-login.png" width="100%" alt="PassGuard Login"></td>
+<td width="50%"><strong>02. Dashboard</strong><br><img src="docs/screenshots/gallery/02-dashboard.png" width="100%" alt="PassGuard Dashboard"></td>
+</tr>
+<tr>
+<td><strong>03. Password Analyzer</strong><br><img src="docs/screenshots/gallery/03-password-analyzer.png" width="100%" alt="Password Analyzer"></td>
+<td><strong>04. Password Generator</strong><br><img src="docs/screenshots/gallery/04-password-generator.png" width="100%" alt="Password Generator"></td>
+</tr>
+<tr>
+<td><strong>05. Password Vault</strong><br><img src="docs/screenshots/gallery/05-password-vault.png" width="100%" alt="Encrypted Password Vault"></td>
+<td><strong>06. Analysis History</strong><br><img src="docs/screenshots/gallery/06-analysis-history.png" width="100%" alt="Analysis History"></td>
+</tr>
+<tr>
+<td colspan="2" align="center"><strong>07. Settings</strong><br><img src="docs/screenshots/gallery/07-settings.png" width="70%" alt="PassGuard Settings"></td>
+</tr>
+</table>
+
 ## Features
 
 ### Password analysis
@@ -125,7 +147,7 @@ Configured limits include:
 
 | Setting | Limit |
 |---|---:|
-| Generation length | 7–15 characters |
+| Generation length | 7-15 characters |
 | Maximum batch size | 50,000 entries |
 | Maximum in-memory generation | 1,000,000 entries |
 
@@ -174,28 +196,28 @@ These controls do not constitute a security certification or a guarantee that th
 
 ```text
 PassGuard/
-├── backend/
-│   ├── app/
-│   │   └── main.py
-│   └── requirements.txt
-├── frontend/
-│   ├── public/
-│   ├── src/
-│   │   ├── App.jsx
-│   │   ├── CrunchCenter.jsx
-│   │   ├── PasswordCrackEstimator.jsx
-│   │   ├── VaultPage.jsx
-│   │   └── vaultCrypto.js
-│   ├── package.json
-│   └── vite.config.js
-├── kali_agent/
-│   ├── agent.py
-│   ├── README.md
-│   └── requirements.txt
-├── .env.example
-├── CRUNCH_INTEGRATION_SETUP.md
-├── start-passguard.ps1
-└── stop-passguard.ps1
++-- backend/
+|   +-- app/
+|   |   \-- main.py
+|   \-- requirements.txt
++-- frontend/
+|   +-- public/
+|   +-- src/
+|   |   +-- App.jsx
+|   |   +-- CrunchCenter.jsx
+|   |   +-- PasswordCrackEstimator.jsx
+|   |   +-- VaultPage.jsx
+|   |   \-- vaultCrypto.js
+|   +-- package.json
+|   \-- vite.config.js
++-- kali_agent/
+|   +-- agent.py
+|   +-- README.md
+|   \-- requirements.txt
++-- .env.example
++-- CRUNCH_INTEGRATION_SETUP.md
++-- start-passguard.ps1
+\-- stop-passguard.ps1
 ```
 
 ## Requirements
