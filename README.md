@@ -27,6 +27,20 @@ The following screenshots show the main PassGuard application interfaces.
 <td colspan="2" align="center"><strong>07. Settings</strong><br><img src="docs/screenshots/gallery/07-settings.png" width="70%" alt="PassGuard Settings"></td>
 </tr>
 </table>
+## Detailed feature screenshots
+
+These additional screenshots show supplementary views of important PassGuard features.
+
+<table>
+<tr>
+<td width="50%"><strong>01. Password Analyzer - Additional View</strong><br><img src="docs/screenshots/gallery/details/01-password-analyzer-additional.png" width="100%" alt="Additional Password Analyzer interface"></td>
+<td width="50%"><strong>02. Password Generator - Additional View 1</strong><br><img src="docs/screenshots/gallery/details/02-password-generator-additional.png" width="100%" alt="Additional Password Generator interface"></td>
+</tr>
+<tr>
+<td width="50%"><strong>03. Password Generator - Additional View 2</strong><br><img src="docs/screenshots/gallery/details/03-password-generator-additional.png" width="100%" alt="Another Password Generator interface"></td>
+<td width="50%"><strong>04. Password Vault - Additional View</strong><br><img src="docs/screenshots/gallery/details/04-password-vault-additional.png" width="100%" alt="Additional Password Vault interface"></td>
+</tr>
+</table>
 
 ## Features
 
