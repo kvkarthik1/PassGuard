@@ -1,4 +1,4 @@
-# PassGuard
+﻿# PassGuard
 
 PassGuard is a password-security application built with React, FastAPI, Python and SQLite. It brings password analysis, password generation, an encrypted password vault and wordlist-generation tools into one interface.
 
@@ -103,6 +103,13 @@ These additional screenshots show supplementary views of important PassGuard fea
 | Kali integration | Python agent, HTTP API |
 | Virtualization for integration testing | Oracle VirtualBox, Kali Linux |
 
+## Project documentation
+
+- [System Architecture](docs/ARCHITECTURE.md)
+- [Security Design](docs/SECURITY_DESIGN.md)
+- [Contributing Guidelines](CONTRIBUTING.md)
+- [Changelog](CHANGELOG.md)
+- [Crunch Integration Setup](CRUNCH_INTEGRATION_SETUP.md)
 ## Architecture
 
 PassGuard uses a React frontend, a FastAPI backend and an SQLite database. The optional Crunch integration runs separately inside Kali Linux.
@@ -398,3 +405,4 @@ This is a development project. Suggestions, bug reports and improvements are wel
 ## License
 
 No license has been added to this repository. Until a license is added, public visibility does not automatically grant permission to reuse, modify or redistribute the source code.
+
